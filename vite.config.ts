@@ -5,6 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3030,
+    allowedHosts: true,
     watch: {
       ignored: ['**/node_modules/**', '**/.git/**'],
       usePolling: true,
