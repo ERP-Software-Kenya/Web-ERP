@@ -4,6 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  VITE_CLERK_PUBLISHABLE_KEY = "pk_live_Y2xlcmsubWVodGFhc3NvY2lhdGVzLm1lJA"
+  VITE_API_BASE_URL = "https://myerp-api.duckdns.org"
+  VITE_CLIENT_URL = "https://app.pramukhdigital.com"
+  VITE_MOBILE_RELEASE_CHANNEL = "stable"
 
 # SPA fallback — serve index.html for all routes
 [[redirects]]
